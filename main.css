@@ -1,0 +1,115 @@
+.start-background-container {
+  color: white;
+  background-color: rgb(31, 113, 228);
+  height: 340px;
+  text-align: center;
+}
+
+.welcome {
+  font-weight: bold;
+  font-size: 45px;
+  margin-top: 0px;
+  margin-bottom: 15px;
+  font-size: clamp(32px, 4vw, 45px);
+}
+
+.functional {
+  font-size: 19px;
+  margin-top: 0px;
+  margin-bottom: 15px;
+}
+
+.scrolling-button {
+  padding: 13px 15px;
+  border: none;
+  border-radius: 7px;
+  font-size: 19px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  background-color: white;
+  transition: background-color 0.15s;
+  cursor: pointer;
+}
+
+.scrolling-button:hover {
+  background-color: rgb(232, 232, 232);
+}
+
+.start-container {
+  padding: 100px 150px;
+}
+
+.about-page {
+  font-weight: 550;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.about-container {
+  padding-left: 300px;
+  padding-right: 290px;
+  padding-top: 115px;
+  padding-bottom: 115px;
+  background-color: white;
+}
+
+
+.about-text {
+  font-size: 20px;
+  line-height: 30px;
+  margin-bottom: 20px;
+}
+
+.about-list {
+  margin-left: 20px;
+}
+
+.services-container {
+  background-color: rgb(248, 248, 248);
+  padding-top: 166px;
+  padding-bottom: 166px;
+  padding-left: 300px;
+  padding-right: 290px;
+}
+
+.services-page {
+  font-weight: 550;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.services-text {
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.contact-page {
+  font-weight: 550;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.contact-text {
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.contact-container {
+  background-color: white;
+  padding-top: 155px;
+  padding-bottom: 155px;
+  padding-left: 300px;
+  padding-right: 290px;
+}
+
+.footer {
+  color: white;
+  font-size: 16px;
+}
+
+.footer-container {
+  background-color: rgb(32, 32, 32);
+  padding-top: 50px;
+  padding-bottom: 50px;
+  text-align: center;
+}

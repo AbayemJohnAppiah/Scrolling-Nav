@@ -1,0 +1,43 @@
+.header {
+  background-color: rgb(32, 32, 32);
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 58px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.start {
+  color: white;
+  flex: 1;
+  margin-left: 50px;
+  width: 0px;
+  min-width: 200px;
+  font-weight: 500;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.about:hover,
+.services:hover,
+.contact:hover {
+  color: rgb(217, 217, 217);
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  width: 200px;
+  margin-right: 55px;
+  color: rgb(148, 148, 148);
+}
+
+.about,
+.services,
+.contact {
+  color: rgb(148, 148, 148);
+  cursor: pointer;
+}
